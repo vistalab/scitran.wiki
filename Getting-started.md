@@ -5,11 +5,11 @@ This wiki describes how to use the **scitran** client methods. It describes how 
 * download-analyze-upload loop
 * launch jobs (Gears), check their status, and download their outputs
 
-**scitran** is built on the FLywheel SDK, and thus the content of this wiki extends the [Flywheel documentation](https://flywheel-io.github.io/core/branches/master/matlab/getting_started.html). The Flywheel SDK commands are all available directly through the **scitran** object.  The **scitran** object extends the Flywheel SDK by including methods that are written at a higher level.
+**scitran** is built on the FLywheel SDK, and thus the content of this wiki extends the [Flywheel documentation](https://flywheel-io.github.io/core/branches/master/matlab/getting_started.html). The Flywheel SDK commands are all available directly through the **scitran** object.  The **scitran** object extends the Flywheel SDK by including methods that are written at a more abstract level.  Examples are provided below.
 
 ### Getting information about an object
 
-This example illustrates the 'look-and-feel' of the **scitran** code.  The first example identifies a group, and then all the projects that are part of the group
+This example illustrates the 'look-and-feel' of the **scitran** code.  The first example identifies a group, the projects that are part of the group, and then prints them out
 ```
 >> st = scitran('stanfordlabs');      % Connect to 'stanfordlabs'
 >> group = st.lookup('wandell');      % Lookup a group based on its ID
@@ -28,7 +28,7 @@ Entry: label.
         ....
 ```
 
-In this second example, we lookup a specific project in a group
+This second example uses lookup to get a specific group project
 ```
 >> thisProject = st.lookup('wandell/HCP')    % This is the HCP project in the group 'wandell'
 
@@ -85,11 +85,11 @@ ans =
 
 ### The find operators
 
-You can find a particular session using this method
+To find a particular session, use this method
 ```
 thisSession = thisProject.sessions.findOne('operator=David');
 ```
-Or you can find a cell array of sessions
+Or find a cell array of sessions within _thisProject_
 ```
 thisSession = thisProject.sessions.find('group=wandell');
 ```
