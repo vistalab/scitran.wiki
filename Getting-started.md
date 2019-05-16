@@ -5,7 +5,7 @@ This wiki describes how to use the **scitran** client methods. It describes how 
 * download-analyze-upload loop
 * launch jobs (Gears), check their status, and download their outputs
 
-This wiki is a complement to the [Flywheel documentation](https://flywheel-io.github.io/core/branches/master/matlab/getting_started.html).
+**scitran** is built on the FLywheel SDK, and thus the content of this wiki extends the [Flywheel documentation](https://flywheel-io.github.io/core/branches/master/matlab/getting_started.html). The Flywheel SDK commands are all available directly through the **scitran** object.  The **scitran** object extends the Flywheel SDK by including methods that are written at a higher level.
 
 ### Getting information about an object
 
