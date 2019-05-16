@@ -7,7 +7,7 @@ This wiki describes how to use the **scitran** client methods. It describes how 
 
 **scitran** is built on the FLywheel SDK, and thus the content of this wiki extends the [Flywheel documentation](https://flywheel-io.github.io/core/branches/master/matlab/getting_started.html). The Flywheel SDK commands are all available directly through the **scitran** object.  The **scitran** object extends the Flywheel SDK by including methods that are written at a more abstract level.  Examples are provided below.
 
-### Getting information about an object
+### Printing object information
 
 This example illustrates the 'look-and-feel' of the **scitran** code.  The first example identifies a group, the projects that are part of the group, and then prints them out
 ```
@@ -28,7 +28,7 @@ Entry: label.
         ....
 ```
 
-This second example uses lookup to get a specific group project
+### Using lookup
 ```
 >> thisProject = st.lookup('wandell/HCP')    % This is the HCP project in the group 'wandell'
 
@@ -54,7 +54,9 @@ thisProject =
        analyses: []
 
 ```
-You can also find projects using the 'find' operator, which works on most objects.
+### 'find' methods
+
+Use the several 'find' operators, which work with most Flywheel objects.  In this case we find all the projects with the label 'HCP'.
 ```
 >> group.projects.find('label=HCP')
 
@@ -64,7 +66,7 @@ ans =
 
     {1×1 flywheel.model.Project}
 ```
-The object _thisProject_ has information about the project. For example, it can return all the sessions that are part of the project
+The object _thisProject_ has the project information. These Flywheel objects include methods that return information.  In this case, we return a list of all the sessions that are part of the project
 ```
 >> sessions = thisProject.sessions();
 >> numel(sessions)
@@ -73,18 +75,6 @@ ans =
 
     31
 ```
-Or list the subjects in a project
-```
->> subjects = thisProject.subjects();
->> numel(subjects)
-
-ans =
-
-    30
-```
-
-### The find operators
-
 To find a particular session, use this method
 ```
 thisSession = thisProject.sessions.findOne('operator=David');
@@ -97,3 +87,15 @@ Or find the first session meeting the criteria, this way
 ```
 thisSession = thisProject.sessions.findFirst('group=wandell');
 ```
+
+### Subject information
+You might get information about all the subjects in a project
+```
+>> subjects = thisProject.subjects();
+>> numel(subjects)
+
+ans =
+
+    30
+```
+
