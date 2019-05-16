@@ -1,9 +1,11 @@
-Most of this wiki describes how to perform tasks using the **scitran** client methods. Tasks include
+This wiki describes how to use the **scitran** client methods. It describes how to accomplish several tasks include
 
 * search for data and metadata
 * download and upload data and metadata
 * download-analyze-upload loop
 * launch jobs (Gears), check their status, and download their outputs
+
+This wiki is a complement to the [Flywheel documentation](https://flywheel-io.github.io/core/branches/master/matlab/getting_started.html).
 
 ### Getting information about an object
 
