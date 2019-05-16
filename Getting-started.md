@@ -98,4 +98,38 @@ ans =
 
     30
 ```
+Each subject object stores (potentially) a lot of information
+```
+>> subjects{1}
+
+ans = 
+
+  Subject with properties:
+
+             id: '5abbb955032b6f00019a5813'
+        project: '57745645ce3b5900238d466c'
+         public: []
+      firstname: []
+       lastname: []
+            age: []
+            sex: []
+         cohort: []
+           type: []
+           race: []
+      ethnicity: []
+        species: []
+         strain: []
+          label: '100307'
+           code: '100307'
+           tags: []
+           info: [1×1 flywheel.model.CommonInfo]
+          files: []
+        parents: [1×1 flywheel.model.ContainerParents]
+        created: 01-Jul-2016 00:40:13
+       modified: 27-Nov-2018 13:17:11
+    permissions: {15×1 cell}
+          notes: []
+     infoExists: 0
+       analyses: []
+```
 
