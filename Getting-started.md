@@ -54,7 +54,7 @@ thisProject =
        analyses: []
 
 ```
-### 'find' methods
+### Using the 'find' methods
 
 Use the several 'find' operators, which work with most Flywheel objects.  In this case we find all the projects with the label 'HCP'.
 ```
