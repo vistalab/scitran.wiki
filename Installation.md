@@ -11,9 +11,9 @@ Add both repositories to your path, say
 
 To verify the installation use
 ```
->> stFlywheelSDK('verify');
-Verified installed version 504
-```
-
+>> st.verify;
+Verified SDK-Flywheel connection.
+SDK version 8.0.0
+Flywheel release emerald.8.0.1
 ```
 
