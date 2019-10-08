@@ -16,6 +16,11 @@ Verified SDK-Flywheel connection.
 SDK version 8.0.0
 Flywheel release emerald.8.0.1
 ```
+## Downloading the Flywheel SDK
+We include the Flywheel sdk as part of the github repository.  However, we update this from time-to-time based on releases at Flywheel.  The web-site where the releases can be found is
+
+    https://github.com/flywheel-io/core/releases
+
 ## Notes on the rest-client.jar 
 
 Installing the Matlab SDK requires that a Dynamic Java Class (rest-client.jar) be on your path. Normally, this is handled automatically by scitran. The rest-client.jar is in the api sub-directory of the flywheel sdk. 
