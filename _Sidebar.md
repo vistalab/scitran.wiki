@@ -5,6 +5,8 @@
     * [Data](Data-organization)
     * [Computation](Computational-organization)
 * [Lookup and Find](Lookup)
+    * [Objects](Object-information)
+    * [Selecting](Selecting-objects)
 * [Search](Search)
 * [Flywheel-SDK](Flywheel-SDK)
 * [Download and read](Download-and-read)
