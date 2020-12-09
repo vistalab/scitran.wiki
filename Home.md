@@ -20,9 +20,9 @@ This **scitran** client is a wrapper on the [Flywheel SDK](Flywheel-SDK) develop
 Justin exposes the same Flywheel endpoints into a [**a scitran python client**](https://github.com/scitran/python-client) and a **scitran 'R' client**.  We are unaware of wrappers for those languages, but perhaps the Matlab wrapper could offer a model.
 
 ### Flywheel documentation.
-
+* [General documentation](https://docs.flywheel.io/hc/en-us)
 * [Flywheel API documentation](https://flywheel-io.github.io/core/branches/master/matlab/flywheel.api.html)
-* [Flywheel SDK Matlab examples](https://flywheel-io.github.io/core/branches/master/matlab/examples.html)
+* [Flywheel SDK Matlab examples](https://flywheel-io.gitlab.io/product/backend/sdk/branches/master/matlab/index.html)
 * [Flywheel manual - Command line interface](https://docs.flywheel.io/display/EM/CLI+and+SDKs)
 * [Flywheel manual - About](https://docs.flywheel.io/display/EM/About+Flywheel)
 * [Flywheel manual - data hierarchy](https://docs.flywheel.io/display/EM/Data+Hierarchy)
