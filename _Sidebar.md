@@ -16,6 +16,7 @@
    * [Gears](Gears)
    * [Analyses](Analyses)
 * [Conceptual overview](Conceptual-overview)
+* [Flywheel videos](Flywheel-videos)
   
 ***
 Notes
