@@ -11,10 +11,10 @@ This wiki describes how to use the **scitran** client methods. It describes how 
 
 This example illustrates the 'look-and-feel' of the **scitran** code.  The first example identifies a group, the projects that are part of the group, and then prints them out
 ```
->> st = scitran('stanfordlabs');      % Connect to 'stanfordlabs'
->> group = st.lookup('wandell');      % Lookup a group based on its ID
->> projects = group.projects();       % Find the projects associated with this group
->> stPrint(projects,'label');         % Print out the project labels ...
+st = scitran('stanfordlabs');      % Connect to 'stanfordlabs'
+group = st.lookup('wandell');      % Lookup a group based on its ID
+projects = group.projects();       % Find the projects associated with this group
+stPrint(projects,'label');         % Print out the project labels ...
 
 Entry: label.
 -----------------------------
