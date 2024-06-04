@@ -16,6 +16,8 @@ group = st.lookup('wandell');      % Lookup a group based on its ID
 projects = group.projects();       % Find the projects associated with this group
 stPrint(projects,'label');         % Print out the project labels ...
 
+Returns
+
 Entry: label.
 -----------------------------
 	1 - BCBL_ILLITERATES 
