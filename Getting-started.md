@@ -32,8 +32,9 @@ Entry: label.
 
 ### Using lookup
 ```
->> thisProject = st.lookup('wandell/HCP')    % This is the HCP project in the group 'wandell'
-
+thisProject = st.lookup('wandell/HCP')    % This is the HCP project in the group 'wandell'
+```
+```
 thisProject = 
 
   ResolverProjectNode with properties:
