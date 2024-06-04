@@ -73,4 +73,4 @@ ans =
 
 ### References
 
-* More details about the [Flywheel SDK](https://flywheel-io.github.io/core/tags/4.4.5/matlab/getting_started.html)
+* More details about the [Flywheel SDK](https://flywheel-io.gitlab.io/product/backend/sdk/tags/18.2.0/matlab/getting_started.html)
