@@ -14,7 +14,8 @@ This simple illustration uses a Project to find the files.
 project = st.lookup('adni/ADNI: T1');
 adniProjectFiles = project.files;
 stPrint(adniProjectFiles,'name')
-
+```
+```
 Entry: name.
 -----------------------------
 	1 - ADNI_GeneralProceduresManual.pdf 
@@ -55,8 +56,10 @@ To reuse data we create a new data container, the **Collection**. A Collection i
 
 All of the Flywheel methods can be invoked from the scitran object. They are available from fw slot, such as
 ```
->> st = scitran('stanfordlabs');
->> st.fw.getVersion
+st = scitran('stanfordlabs');
+st.fw.getVersion
+```
+```
 ans = 
 
   VersionOutput with properties:
