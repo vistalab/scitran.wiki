@@ -61,8 +61,10 @@ thisProject =
 
 Use the several 'find' operators, which work with most Flywheel objects.  In this case we find all the projects with the label 'HCP'.
 ```
->> group.projects.find('label=HCP')
+group.projects.find('label=HCP')
+```
 
+```
 ans =
 
   1×1 cell array
@@ -71,9 +73,10 @@ ans =
 ```
 The object _thisProject_ has the project information. These Flywheel objects include methods that return information.  In this case, we return a list of all the sessions that are part of the project
 ```
->> sessions = thisProject.sessions();
->> numel(sessions)
-
+sessions = thisProject.sessions();
+numel(sessions)
+```
+```
 ans =
 
     31
@@ -94,17 +97,19 @@ thisSession = thisProject.sessions.findFirst('group=wandell');
 ### Subject information
 You might get information about all the subjects in a project
 ```
->> subjects = thisProject.subjects();
->> numel(subjects)
-
+subjects = thisProject.subjects();
+numel(subjects)
+```
+```
 ans =
 
     30
 ```
 Each subject object stores (potentially) a lot of information
 ```
->> subjects{1}
-
+subjects{1}
+```
+```
 ans = 
 
   Subject with properties:
